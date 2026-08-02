@@ -1,0 +1,443 @@
+.i-phone-16-17-pro-max-1,
+.i-phone-16-17-pro-max-1 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-1 {
+  background: #1d2226;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.images-removebg-preview-4-1 {
+  width: 155px;
+  height: 155px;
+  position: absolute;
+  left: 142px;
+  top: 97px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.back {
+  color: #ffffff;
+  text-align: center;
+  font-family: "SfPro-Regular", sans-serif;
+  font-size: 14px;
+  line-height: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: 30px;
+  top: 90px;
+  width: 38px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-2257 {
+  background: rgba(88, 130, 193, 0.28);
+  border-radius: 28.46px;
+  border-width: 2.13px;
+  border-style: solid;
+  border-image: linear-gradient(
+    135.59deg,
+    rgba(88, 130, 193, 0.49) 0%,
+    rgba(88, 130, 193, 0.11) 100%
+  );
+  border-image-slice: 1;
+  padding: 40px 80px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-start;
+  height: 565px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: calc(50% - 185px);
+  overflow: hidden;
+  backdrop-filter: blur(8.89px);
+}
+.frame-2256 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 250px;
+  position: relative;
+}
+.login {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.group-2250 {
+  flex-shrink: 0;
+  width: 250px;
+  height: 154.58px;
+  position: static;
+}
+.frame-4 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 0px;
+  top: 54px;
+}
+.email {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1 {
+  background: #ffffff;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #bcbec0;
+  border-width: 0.71px;
+  padding: 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 250px;
+  height: 32px;
+  position: relative;
+  overflow: hidden;
+}
+.username-gmail-com {
+  color: #bcbec0;
+  text-align: left;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.forgot-password {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 125px);
+  top: calc(50% - -20.75px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 0px;
+  top: 126px;
+}
+.password {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-2 {
+  background: #ffffff;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #bcbec0;
+  border-width: 0.71px;
+  padding: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 250px;
+  height: 32px;
+  position: relative;
+  overflow: hidden;
+}
+.password2 {
+  color: #bcbec0;
+  text-align: left;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.clarity-eye-hide-line {
+  border-radius: 28.46px;
+  flex-shrink: 0;
+  width: 11.38px;
+  height: 11.38px;
+  position: relative;
+  overflow: visible;
+}
+.or-continue-with {
+  color: #ffffff;
+  text-align: center;
+  font-family: "GilroyMedium-☞", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-2254 {
+  display: flex;
+  flex-direction: row;
+  gap: 17px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-2253 {
+  background: #ffffff;
+  border-radius: 7.11px;
+  border-style: solid;
+  border-color: #bcbec0;
+  border-width: 0.71px;
+  padding: 9px 45px 9px 45px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+.flat-color-icons-google {
+  border-radius: 28.46px;
+  flex-shrink: 0;
+  width: 17.08px;
+  height: 17.08px;
+  position: relative;
+  overflow: hidden;
+}
+.group-2212 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+}
+.frame-2252 {
+  background: #ffffff;
+  border-radius: 7.11px;
+  border-style: solid;
+  border-color: #bcbec0;
+  border-width: 0.71px;
+  padding: 9px 45px 9px 45px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+.akar-icons-github-fill {
+  border-radius: 28.46px;
+  flex-shrink: 0;
+  width: 17.08px;
+  height: 17.08px;
+  position: relative;
+  overflow: hidden;
+}
+.group {
+  width: 100%;
+  height: 97.53%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 2.47%;
+  top: 0%;
+  overflow: visible;
+}
+.frame-2251 {
+  background: #ffffff;
+  border-radius: 7.11px;
+  border-style: solid;
+  border-color: #bcbec0;
+  border-width: 0.71px;
+  padding: 9px 45px 9px 45px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+.bi-facebook {
+  border-radius: 28.46px;
+  flex-shrink: 0;
+  width: 17.08px;
+  height: 17.08px;
+  position: relative;
+  overflow: hidden;
+}
+.group2 {
+  width: 100.01%;
+  height: 100.01%;
+  position: absolute;
+  right: 0%;
+  left: -0.01%;
+  bottom: -0.01%;
+  top: -0.01%;
+  overflow: visible;
+}
+.don-t-have-an-account-yet-register-for-free {
+  color: #ffffff;
+  text-align: center;
+  font-family: "-", sans-serif;
+  font-size: 9.960416793823242px;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.don-t-have-an-account-yet-register-for-free-span {
+  font-family: "GilroyRegular-☞", sans-serif;
+}
+.don-t-have-an-account-yet-register-for-free-span2 {
+  font-family: "GilroyBold-☞", sans-serif;
+}
+.frame-5 {
+  background: #003465;
+  border-radius: 7.11px;
+  padding: 16px 161px 16px 161px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 250px;
+  height: 40px;
+  position: relative;
+  overflow: hidden;
+}
+.sign-in {
+  color: #ffffff;
+  text-align: left;
+  font-family: "GilroyBold-☞", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+._12-57 {
+  color: var(--grays-white, #ffffff);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 33px;
+}
+.icon {
+  width: 1.82%;
+  height: 1.46%;
+  position: fixed;
+  right: 25.45%;
+  left: 72.73%;
+  bottom: 96.34%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon4 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}
+.home-indicator {
+  border-radius: 0px;
+  width: 134px;
+  height: 5px;
+  position: fixed;
+  left: calc(50% - 72px);
+  bottom: 10px;
+  overflow: visible;
+}
+.vector {
+  width: 6.59%;
+  height: 2.41%;
+  position: fixed;
+  right: 85.91%;
+  left: 7.5%;
+  bottom: 90.9%;
+  top: 6.69%;
+  overflow: visible;
+}

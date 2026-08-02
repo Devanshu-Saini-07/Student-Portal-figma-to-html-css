@@ -1,0 +1,506 @@
+.i-phone-16-17-pro-max-17,
+.i-phone-16-17-pro-max-17 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-17 {
+  background: #ffffff;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-116 {
+  background: rgba(51, 72, 211, 0.1);
+  border-radius: 25px;
+  width: 412px;
+  height: 195px;
+  position: absolute;
+  left: 14px;
+  top: 152px;
+}
+.rectangle-118 {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.5);
+  border-width: 1px;
+  width: 412px;
+  height: 195px;
+  position: absolute;
+  left: 14px;
+  top: 366px;
+}
+.rectangle-119 {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.5);
+  border-width: 1px;
+  width: 412px;
+  height: 195px;
+  position: absolute;
+  left: 14px;
+  top: 590px;
+}
+.rectangle-120 {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.5);
+  border-width: 1px;
+  width: 412px;
+  height: 61px;
+  position: absolute;
+  left: 15px;
+  top: 798px;
+}
+.profile {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 34px;
+  top: 91px;
+  width: 133px;
+  height: 52px;
+}
+.vector {
+  width: 6.82%;
+  height: 3.14%;
+  position: absolute;
+  right: 7.95%;
+  left: 85.23%;
+  bottom: 86.82%;
+  top: 10.04%;
+  overflow: visible;
+}
+.image-3 {
+  border-radius: 50px;
+  width: 94px;
+  height: 101px;
+  position: absolute;
+  left: 33px;
+  top: 168px;
+  object-fit: cover;
+  aspect-ratio: 94/101;
+}
+.ellipse-12 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  left: 92px;
+  top: 234px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.line-md-pencil {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 98px;
+  top: 239px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group {
+  height: auto;
+  position: absolute;
+  left: 3px;
+  top: 3.25px;
+  overflow: visible;
+}
+.devanshu-saini {
+  color: rgba(0, 0, 0, 0.85);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  position: absolute;
+  left: 157px;
+  top: 176px;
+  width: 189px;
+  height: 26px;
+}
+.b-tech-cse {
+  color: rgba(0, 0, 0, 0.6);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  left: 157px;
+  top: 214px;
+  width: 116px;
+  height: 20px;
+}
+._2nd-year {
+  color: rgba(0, 0, 0, 0.6);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  left: 280px;
+  top: 214px;
+  width: 116px;
+  height: 20px;
+}
+.div {
+  color: rgba(0, 0, 0, 0.6);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  position: absolute;
+  left: 262px;
+  top: 198px;
+}
+.rectangle-117 {
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 5px;
+  width: 74px;
+  height: 27px;
+  position: absolute;
+  left: 157px;
+  top: 246px;
+}
+.a-203 {
+  color: #3b82f6;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  left: 167px;
+  top: 248px;
+}
+.vector2 {
+  width: 4.09%;
+  height: 1.46%;
+  position: absolute;
+  right: 60%;
+  left: 35.91%;
+  bottom: 67.99%;
+  top: 30.54%;
+  overflow: visible;
+}
+.vector3 {
+  width: 4.32%;
+  height: 1.99%;
+  position: absolute;
+  right: 60%;
+  left: 35.68%;
+  bottom: 64.75%;
+  top: 33.26%;
+  overflow: visible;
+}
+.devanshu-saini-poornima-org {
+  color: rgba(0, 0, 0, 0.7);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  position: absolute;
+  left: 186px;
+  top: 290px;
+  width: 249px;
+  height: 16px;
+}
+._91-8929692842 {
+  color: rgba(0, 0, 0, 0.7);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  position: absolute;
+  left: 186px;
+  top: 318px;
+  width: 132px;
+  height: 21px;
+}
+.rectangle-43 {
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  left: 33px;
+  top: 384px;
+}
+.vector4 {
+  width: 6.82%;
+  height: 2.72%;
+  position: absolute;
+  right: 84.09%;
+  left: 9.09%;
+  bottom: 56.38%;
+  top: 40.9%;
+  overflow: visible;
+}
+.academic-info {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  position: absolute;
+  left: 92px;
+  top: 384px;
+  width: 108px;
+  height: 18px;
+}
+.quick-links {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  left: 35px;
+  top: 606px;
+  width: 108px;
+  height: 18px;
+}
+.roll-number-section-department-college {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 92px;
+  top: 424px;
+  width: 92px;
+  height: 135px;
+}
+._25-eptcs-045-a-3-computer-engg-piet-jaipur {
+  color: rgba(0, 0, 0, 0.8);
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  left: 286px;
+  top: 424px;
+  width: 136px;
+  height: 135px;
+}
+.log-out {
+  color: #ff0000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  position: absolute;
+  left: 181px;
+  top: 816px;
+  width: 67px;
+  height: 15px;
+}
+.rectangle-82 {
+  background: #d9d9d9;
+  width: 440px;
+  height: 85px;
+  position: fixed;
+  left: 0px;
+  top: 871px;
+}
+.rectangle-81 {
+  background: #ffd8be;
+  border-radius: 50px;
+  width: 85px;
+  height: 41px;
+  position: fixed;
+  left: 172px;
+  top: 881px;
+}
+.bell {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 310px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.calender {
+  color: #ff893b;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: fixed;
+  left: 188px;
+  top: 906px;
+  width: 66px;
+  height: 14px;
+}
+.notification {
+  color: rgba(0, 0, 0, 0.45);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: fixed;
+  left: 289px;
+  top: 904px;
+  width: 79px;
+  height: 9px;
+}
+.home {
+  color: rgba(0, 0, 0, 0.43);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: fixed;
+  left: 17px;
+  top: 905px;
+  width: 54px;
+  height: 15px;
+}
+.attendance {
+  color: rgba(0, 0, 0, 0.41);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: fixed;
+  left: 76px;
+  top: 905px;
+  width: 81px;
+  height: 10px;
+}
+.profile2 {
+  color: rgba(0, 0, 0, 0.48);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: fixed;
+  left: 381px;
+  top: 904px;
+  width: 50px;
+  height: 20px;
+}
+.material-symbols-light-home-outline {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 20px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.iconamoon-profile-thin {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 387px;
+  top: 876px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group2 {
+  width: 66.67%;
+  height: 66.67%;
+  position: absolute;
+  right: 16.67%;
+  left: 16.67%;
+  bottom: 16.67%;
+  top: 16.67%;
+  overflow: visible;
+}
+.material-symbols-light-assignment-outline {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 94px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.vector5 {
+  width: 4.55%;
+  height: 2.09%;
+  position: fixed;
+  right: 48.86%;
+  left: 46.59%;
+  bottom: 5.65%;
+  top: 92.26%;
+  overflow: visible;
+}
+._12-57 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 33px;
+}
+.icon {
+  width: 1.82%;
+  height: 1.46%;
+  position: fixed;
+  right: 25.45%;
+  left: 72.73%;
+  bottom: 96.34%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon4 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}
+.vector6 {
+  width: 6.59%;
+  height: 2.41%;
+  position: fixed;
+  right: 86.59%;
+  left: 6.82%;
+  bottom: 91.42%;
+  top: 6.17%;
+  overflow: visible;
+}
+.home-indicator {
+  border-radius: 0px;
+  width: 134px;
+  height: 5px;
+  position: fixed;
+  left: calc(50% - 72px);
+  bottom: 10px;
+  overflow: visible;
+}

@@ -1,0 +1,262 @@
+.i-phone-16-17-pro-max-3,
+.i-phone-16-17-pro-max-3 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-3 {
+  background: #ffffff;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.image-1 {
+  border-style: solid;
+  border-color: var(--grays-black, #000000);
+  border-width: 1px;
+  width: 736px;
+  height: 1308px;
+  position: absolute;
+  left: -26px;
+  top: -134px;
+  object-fit: cover;
+  aspect-ratio: 736/1308;
+}
+.search {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 35px;
+  padding: 8px 10px 8px 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  align-items: center;
+  justify-content: flex-start;
+  position: absolute;
+  left: 178px;
+  top: 811px;
+  backdrop-filter: blur(27.18px);
+}
+.search2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "SfPro-Regular", sans-serif;
+  font-size: 10px;
+  line-height: 11px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.search3 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "SfPro-Regular", sans-serif;
+  font-size: 12px;
+  line-height: 12px;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.background {
+  border-radius: 0px;
+  height: 96px;
+  position: absolute;
+  right: 38px;
+  left: 36px;
+  bottom: 11px;
+  overflow: visible;
+}
+.i-os-dark-icon {
+  width: 13.64%;
+  height: 60px;
+  position: absolute;
+  right: 74.09%;
+  left: 12.27%;
+  bottom: 29px;
+  overflow: visible;
+}
+.i-os-dark-icon2 {
+  width: 13.64%;
+  height: 60px;
+  position: absolute;
+  right: 53.64%;
+  left: 32.73%;
+  bottom: 29px;
+}
+.bg {
+  border-radius: 0px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+}
+.ellipse-32 {
+  background: linear-gradient(
+    180deg,
+    rgba(27, 201, 250, 1) 0%,
+    rgba(31, 112, 240, 1) 76.00507140159607%
+  );
+  border-radius: 50%;
+  width: 87.5%;
+  height: 87.5%;
+  position: absolute;
+  right: 6.25%;
+  left: 6.25%;
+  bottom: 6.25%;
+  top: 6.25%;
+}
+.vector {
+  width: 81.25%;
+  height: 81.25%;
+  position: absolute;
+  right: 9.38%;
+  left: 9.37%;
+  bottom: 9.38%;
+  top: 9.38%;
+  overflow: visible;
+}
+.group-65 {
+  width: 7.81%;
+  height: 81.25%;
+  position: absolute;
+  right: 16.22%;
+  left: 75.96%;
+  bottom: 0.24%;
+  top: 18.51%;
+  transform: translate(-36.88px, 0px);
+  overflow: visible;
+}
+.i-os-dark-icon3 {
+  width: 13.64%;
+  height: 60px;
+  position: absolute;
+  right: 33.18%;
+  left: 53.18%;
+  bottom: 29px;
+  overflow: visible;
+}
+.bg2 {
+  width: 13.64%;
+  height: 6.28%;
+  position: absolute;
+  right: 12.73%;
+  left: 73.64%;
+  bottom: 3.03%;
+  top: 90.69%;
+  overflow: visible;
+}
+.apple-music-icon {
+  border-radius: 0px;
+  width: 7.27%;
+  height: 4.29%;
+  position: absolute;
+  right: 16.36%;
+  left: 76.36%;
+  bottom: 4.08%;
+  top: 91.63%;
+  overflow: visible;
+}
+.images-1 {
+  border-radius: 50px;
+  width: 65px;
+  height: 65px;
+  position: absolute;
+  left: 41px;
+  top: 111px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.weather {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(--iphone-font, "SfPro-Regular", sans-serif);
+  font-size: 14px;
+  line-height: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 68px);
+  top: 179px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.weather2 {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(--iphone-font, "SfPro-Regular", sans-serif);
+  font-size: 14px;
+  line-height: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 173px);
+  top: 179px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.i-os-dark-icon4 {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: calc(50% - 82px);
+  top: 116px;
+  overflow: visible;
+}
+._12-57 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 33px;
+}
+.icon {
+  width: 1.82%;
+  height: 1.46%;
+  position: fixed;
+  right: 25.45%;
+  left: 72.73%;
+  bottom: 96.34%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon4 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}

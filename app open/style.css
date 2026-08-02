@@ -1,0 +1,109 @@
+.i-phone-16-17-pro-max-20,
+.i-phone-16-17-pro-max-20 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-20 {
+  background: #ffffff;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.images-1 {
+  border-radius: 100px;
+  width: 207px;
+  height: 207px;
+  position: absolute;
+  left: 117px;
+  top: 375px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.line-md-arrow-right {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 294px;
+  top: 612px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group {
+  width: 4.09%;
+  height: 1.46%;
+  position: absolute;
+  right: 47.95%;
+  left: 47.95%;
+  bottom: 32.74%;
+  top: 65.79%;
+  overflow: visible;
+}
+.ellipse-13 {
+  background: rgba(88, 130, 193, 0.3);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 195px;
+  top: 611px;
+}
+._12-57 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 33px;
+}
+.icon {
+  width: 1.82%;
+  height: 1.46%;
+  position: fixed;
+  right: 25.45%;
+  left: 72.73%;
+  bottom: 96.34%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon4 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}
+.home-indicator {
+  border-radius: 0px;
+  width: 134px;
+  height: 5px;
+  position: fixed;
+  left: calc(50% - 72px);
+  bottom: 10px;
+  overflow: visible;
+}

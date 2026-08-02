@@ -1,0 +1,315 @@
+.i-phone-16-17-pro-max-7,
+.i-phone-16-17-pro-max-7 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-7 {
+  background: #ffffff;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-14 {
+  background: #fb8c00;
+  width: 440px;
+  height: 152px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.current-issue {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 70px;
+  top: 78px;
+  width: 176px;
+  height: 25px;
+}
+.rectangle-15 {
+  background: #d9d9d9;
+  border-radius: 24px;
+  width: 392px;
+  height: 140px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 180px;
+}
+.case-id {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  position: absolute;
+  left: 40px;
+  top: 200px;
+}
+.cbx-2026-00123 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 40px;
+  top: 230px;
+}
+.attendence-not-showing {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  position: absolute;
+  left: 40px;
+  top: 270px;
+}
+.status {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  position: absolute;
+  left: 264px;
+  top: 200px;
+}
+.rectangle-19 {
+  background: #ffa500;
+  border-radius: 20px;
+  width: 128px;
+  height: 40px;
+  position: absolute;
+  left: 264px;
+  top: 238px;
+}
+.in-progress {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  position: absolute;
+  left: 296px;
+  top: 249px;
+}
+.line-1 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px 0 0 0;
+  width: 79px;
+  height: 0px;
+  position: absolute;
+  left: 228px;
+  top: 206px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+}
+.rectangle-82 {
+  background: #d9d9d9;
+  width: 440px;
+  height: 85px;
+  position: absolute;
+  left: 0px;
+  top: 871px;
+}
+.rectangle-81 {
+  background: #ffd8be;
+  border-radius: 50px;
+  width: 85px;
+  height: 41px;
+  position: absolute;
+  left: 172px;
+  top: 881px;
+}
+.bell {
+  width: 26px;
+  height: 26px;
+  position: absolute;
+  left: 310px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.calender {
+  color: #ff893b;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 188px;
+  top: 906px;
+  width: 66px;
+  height: 14px;
+}
+.notification {
+  color: rgba(0, 0, 0, 0.45);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 289px;
+  top: 904px;
+  width: 79px;
+  height: 9px;
+}
+.home {
+  color: rgba(0, 0, 0, 0.43);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 17px;
+  top: 905px;
+  width: 54px;
+  height: 15px;
+}
+.attendance {
+  color: rgba(0, 0, 0, 0.41);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 76px;
+  top: 905px;
+  width: 81px;
+  height: 10px;
+}
+.profile {
+  color: rgba(0, 0, 0, 0.48);
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 381px;
+  top: 904px;
+  width: 50px;
+  height: 20px;
+}
+.vector {
+  width: 6.59%;
+  height: 2.41%;
+  position: fixed;
+  right: 89.32%;
+  left: 4.09%;
+  bottom: 89.23%;
+  top: 8.37%;
+  overflow: visible;
+}
+.icon {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}
+._12-57 {
+  color: var(--grays-white, #ffffff);
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 40px;
+}
+.home-indicator {
+  border-radius: 0px;
+  width: 134px;
+  height: 5px;
+  position: fixed;
+  left: calc(50% - 72px);
+  bottom: 10px;
+  overflow: visible;
+}
+.codicon-session-in-progress {
+  width: 16px;
+  height: 16px;
+  position: fixed;
+  left: 274px;
+  top: 250px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.material-symbols-light-home-outline {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 20px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.iconamoon-profile-thin {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 387px;
+  top: 876px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group {
+  width: 66.67%;
+  height: 66.67%;
+  position: absolute;
+  right: 16.67%;
+  left: 16.67%;
+  bottom: 16.67%;
+  top: 16.67%;
+  overflow: visible;
+}
+.material-symbols-light-assignment-outline {
+  width: 26px;
+  height: 26px;
+  position: fixed;
+  left: 94px;
+  top: 879px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.vector2 {
+  width: 4.55%;
+  height: 2.09%;
+  position: fixed;
+  right: 48.86%;
+  left: 46.59%;
+  bottom: 5.65%;
+  top: 92.26%;
+  overflow: visible;
+}

@@ -1,0 +1,138 @@
+.i-phone-16-17-pro-max-2,
+.i-phone-16-17-pro-max-2 * {
+  box-sizing: border-box;
+}
+.i-phone-16-17-pro-max-2 {
+  background: #ffffff;
+  height: 956px;
+  position: relative;
+  overflow: hidden;
+}
+.image-1 {
+  border-style: solid;
+  border-color: var(--grays-black, #000000);
+  border-width: 1px;
+  width: 736px;
+  height: 1308px;
+  position: absolute;
+  left: -26px;
+  top: -134px;
+  object-fit: cover;
+  aspect-ratio: 736/1308;
+}
+.line-md-chevron-up {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 203px;
+  top: 885px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.scroll-up-for-menu {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: absolute;
+  left: 158px;
+  top: 913px;
+  width: 115px;
+  height: 29px;
+}
+.wednesday-7-september {
+  color: var(--muted-palet-chrome-white, #d7ebc1);
+  text-align: center;
+  font-family: "SfProText-Semibold", sans-serif;
+  font-size: 20px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  font-weight: 600;
+  position: absolute;
+  left: 28px;
+  top: 105px;
+  width: 375px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+._12-57 {
+  color: var(--muted-palet-chrome-white, #d7ebc1);
+  text-align: center;
+  font-family: "SfProRounded-Semibold", sans-serif;
+  font-size: 96px;
+  line-height: 18px;
+  letter-spacing: -4px;
+  font-weight: 600;
+  position: absolute;
+  left: 28px;
+  top: 136px;
+  width: 375px;
+  height: 81px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+._12-572 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: fixed;
+  left: 33px;
+  top: 23px;
+  width: 73px;
+  height: 33px;
+}
+.icon {
+  width: 1.82%;
+  height: 1.46%;
+  position: fixed;
+  right: 25.45%;
+  left: 72.73%;
+  bottom: 96.34%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon2 {
+  width: 3.33%;
+  height: 1.44%;
+  position: fixed;
+  right: 20.08%;
+  left: 76.59%;
+  bottom: 96.37%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon3 {
+  width: 3.75%;
+  height: 1.31%;
+  position: fixed;
+  right: 14.89%;
+  left: 81.36%;
+  bottom: 96.5%;
+  top: 2.2%;
+  overflow: visible;
+}
+.icon4 {
+  width: 5.23%;
+  height: 1.15%;
+  position: fixed;
+  right: 8.18%;
+  left: 86.59%;
+  bottom: 96.44%;
+  top: 2.41%;
+  overflow: visible;
+}
+.home-indicator {
+  border-radius: 0px;
+  width: 134px;
+  height: 5px;
+  position: fixed;
+  left: calc(50% - 72px);
+  bottom: 10px;
+  overflow: visible;
+}
