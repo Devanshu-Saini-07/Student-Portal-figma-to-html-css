@@ -105,7 +105,7 @@ Project video.mp4
 1. Clone the repository
 
 ```bash
-git clone https://github.com/Devanshu-Saini-07/REPOSITORY_NAME.git
+git clone https://github.com/Devanshu-Saini-07/Student-Portal-figma-to-html-css.git
 ```
 
 2. Open the project folder.
